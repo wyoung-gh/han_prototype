@@ -1,0 +1,6 @@
+{
+  "name": "Haneeza Swimwear",
+  "description": "A luxury modern swimwear and resortwear brand with quiet elegance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

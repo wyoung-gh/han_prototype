@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400..900;1,400..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Bodoni Moda", Georgia, serif;
+  --font-sans: "Montserrat", sans-serif;
+  
+  --color-brand-bg: #f9fbfe;
+  --color-brand-primary: #0f4c81;
+  --color-brand-primary-light: #3476af;
+  --color-brand-secondary: #4a5d6e;
+  --color-brand-surface: #ffffff;
+  --color-brand-container: #e9eff5;
+  --color-brand-container-low: #f4f7fa;
+  --color-brand-on-surface: #101c26;
+  --color-brand-on-surface-variant: #334455;
+  --color-brand-outline: #5c7287;
+  --color-brand-outline-variant: #cbd8e5;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-on-surface);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+}
+
+/* Custom fade in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom styled scrollbars for high fidelity */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-brand-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-outline-variant);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-outline);
+}
